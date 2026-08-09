@@ -90,8 +90,6 @@ def plot_series(data, initial_date, proy):
 
     return fig
 
-
-
 def description_card():
     """
     :return: A Div containing dashboard title & descriptions.

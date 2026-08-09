@@ -108,7 +108,6 @@ def description_card():
         ],
     )
 
-
 def generate_control_card():
     """
     :return: A Div containing controls for graphs.
@@ -218,8 +217,6 @@ app.layout = html.Div(
         ),
     ],
 )
-
-
 @app.callback(
     Output(component_id="plot_series", component_property="figure"),
     [Input(component_id="datepicker-inicial", component_property="date"),
@@ -238,7 +235,6 @@ def update_output_div(date, hour, proy):
         # Graficar
         plot = plot_series(data, initial_date, int(proy))
         return plot
-
 
 # Run the server
 if __name__ == "__main__":

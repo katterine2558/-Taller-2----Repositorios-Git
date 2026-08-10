@@ -24,7 +24,7 @@ def load_data():
     df = df.set_index("time")
     return df
 
-
+#cambio de punto 4 taller 2
 
 # Cargar datos
 data = load_data()
